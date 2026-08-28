@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZENZX SHOP</title>
+    <!-- Memuat Font Awesome untuk ikon WhatsApp, Instagram, dan TikTok -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Efek Lampu Disko & Warna Dasar */
+        @keyframes discoGlow {
+            0% {
+                box-shadow: 0 0 15px #a855f7, 0 0 30px #a855f7, inset 0 0 15px #a855f7;
+                border-color: #d946ef;
+            }
+            33% {
+                box-shadow: 0 0 15px #ec4899, 0 0 30px #ec4899, inset 0 0 15px #ec4899;
+                border-color: #a855f7;
+            }
+            66% {
+                box-shadow: 0 0 15px #8b5cf6, 0 0 30px #8b5cf6, inset 0 0 15px #8b5cf6;
+                border-color: #c084fc;
+            }
+            100% {
+                box-shadow: 0 0 15px #a855f7, 0 0 30px #a855f7, inset 0 0 15px #a855f7;
+                border-color: #d946ef;
+            }
+        }
+
+        @keyframes textNeon {
+            0%, 100% {
+                text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 20px #a855f7, 0 0 40px #a855f7, 0 0 80px #a855f7;
+            }
+            50% {
+                text-shadow: 0 0 2px #fff, 0 0 5px #fff, 0 0 10px #d946ef, 0 0 20px #d946ef, 0 0 40px #d946ef;
+            }
+        }
+
+        body {
+            background-color: #0b0214;
+            background-image: radial-gradient(circle at center, #1e0533 0%, #0b0214 100%);
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 420px;
+            background: rgba(20, 5, 35, 0.75);
+            backdrop-filter: blur(10px);
+            border: 2px solid #a855f7;
+            border-radius: 25px;
+            padding: 30px 20px;
+            text-align: center;
+            animation: discoGlow 6s infinite alternate;
+        }
+
+        /* Kotak Foto Segi Empat Sedikit Melengkung */
+        .profile-pic-container {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 20px auto;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 3px solid #d946ef;
+            box-shadow: 0 0 15px #a855f7;
+        }
+
+        .profile-pic-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Papan Nama ZENZX SHOP */
+        .shop-title {
+            font-size: 26px;
+            font-weight: bold;
+            color: #f3e8ff;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+            animation: textNeon 2s infinite;
+        }
+
+        /* Bio */
+        .shop-bio {
+            font-size: 14px;
+            color: #e9d5ff;
+            margin-bottom: 30px;
+            font-style: italic;
+            text-shadow: 0 0 8px rgba(168, 85, 247, 0.6);
+        }
+
+        /* Daftar Tautan Tombol */
+        .links-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .btn-link {
+            display: flex;
+            align-items: center;
+            background: rgba(45, 10, 75, 0.6);
+            border: 2px solid #a855f7;
+            padding: 12px 20px;
+            border-radius: 14px;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 8px rgba(168, 85, 247, 0.3);
+        }
+
+        .btn-link i, .btn-link img {
+            width: 35px;
+            height: 35px;
+            margin-right: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        .btn-link i {
+            font-size: 22px;
+        }
+
+        /* Warna Ikon & Efek Hover Tombol */
+        .btn-link.wa i { color: #25D366; }
+        .btn-link.ig i { color: #E4405F; }
+        .btn-link.tiktok i { color: #00f2fe; }
+
+        .btn-link:hover {
+            background: rgba(168, 85, 247, 0.3);
+            border-color: #f43f5e;
+            box-shadow: 0 0 20px #d946ef, inset 0 0 10px #d946ef;
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- FOTO: Ganti URL di dalam tanda kutip (src="...") dengan link foto Anda -->
+        <div class="profile-pic-container">
+            <img src="https://e.top4top.io/p_3892faaza1.jpg" alt="Foto Profil">
+        </div>
+
+        <!-- PAPAN NAMA -->
+        <div class="shop-title">ZENZX SHOP</div>
+
+        <!-- BIO -->
+        <div class="shop-bio">"Fokus Pada Proses, Bukan Pada Hasil"</div>
+
+        <!-- DAFTAR TAUTAN (Ubah teks di dalam href="..." sesuai tujuan Anda) -->
+        <div class="links-list">
+            <!-- Tautan Akses WhatsApp -->
+            <a href="https://wa.me/6285788766589" class="btn-link wa" target="_blank">
+                <img src="https://e.top4top.io/p_3892faaza1.jpg" alt="Logo WA"> Chat WhatsApp
+            </a>
+
+            <!-- Tautan Grup WhatsApp -->
+            <a href="https://chat.whatsapp.com/G8A2XF4gm3j3BEzhINYKFT" class="btn-link wa" target="_blank">
+                <img src="https://e.top4top.io/p_3892faaza1.jpg" alt="Logo Grup WA"> Grup WhatsApp
+            </a>
+
+            <!-- Tautan Saluran WhatsApp -->
+            <a href="https://whatsapp.com/channel/0029Vb9SRnOK0IBZkiWR7m2j" class="btn-link wa" target="_blank">
+                <img src="https://e.top4top.io/p_3892faaza1.jpg" alt="Logo Saluran WA"> Saluran WhatsApp
+            </a>
+
+            <!-- Tautan Instagram -->
+            <a href="https://instagram.com/zenzxshop" class="btn-link ig" target="_blank">
+                <img src="https://e.top4top.io/p_3892faaza1.jpg" alt="Logo IG"> Instagram
+            </a>
+
+            <!-- Tautan TikTok -->
+            <a href="https://tiktok.com/jb_zenzxshop" class="btn-link tiktok" target="_blank">
+                <img src="https://e.top4top.io/p_3892faaza1.jpg" alt="Logo TikTok"> TikTok
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
